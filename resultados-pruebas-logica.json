@@ -1,0 +1,57 @@
+[
+  {
+    "prueba": "Imágenes WebP en catálogo y HTML",
+    "estado": "Cumple",
+    "detalle": "3 archivos WebP existentes y referenciados"
+  },
+  {
+    "prueba": "Precios originales",
+    "estado": "Cumple",
+    "detalle": "S/ 12, 15 y 25"
+  },
+  {
+    "prueba": "Descuento por volumen",
+    "estado": "Cumple",
+    "detalle": "S/ 12, 11 y 10 según tramo"
+  },
+  {
+    "prueba": "Carrito y fotos compartidas",
+    "estado": "Cumple",
+    "detalle": "11 unidades, S/ 125 y evento carrito:cambio"
+  },
+  {
+    "prueba": "Edición del carrito",
+    "estado": "Cumple",
+    "detalle": "Total S/ 24 tras quitar gasificada"
+  },
+  {
+    "prueba": "Validación DNI y celular",
+    "estado": "Cumple",
+    "detalle": "Datos correctos aceptados; incorrectos rechazados"
+  },
+  {
+    "prueba": "Correo y contraseña",
+    "estado": "Cumple",
+    "detalle": "Casos válidos e inválidos evaluados"
+  },
+  {
+    "prueba": "RUC y tarjeta",
+    "estado": "Cumple",
+    "detalle": "Verificadores válidos e inválidos"
+  },
+  {
+    "prueba": "Registro e inicio de sesión local",
+    "estado": "Cumple",
+    "detalle": "Registro, cierre, rechazo de clave errónea y acceso correcto"
+  },
+  {
+    "prueba": "Pago simulado y rechazo",
+    "estado": "Cumple",
+    "detalle": "Tarjeta de prueba rechazada y aprobada; últimos 4 dígitos"
+  },
+  {
+    "prueba": "Persistencia e historial local",
+    "estado": "Cumple",
+    "detalle": "1 pedido guardado; carrito vacío"
+  }
+]

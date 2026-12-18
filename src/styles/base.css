@@ -1,0 +1,156 @@
+/* ===== 1. VARIABLES Y BASE ===== */
+:root{--azul:#0a63c9;--azul-osc:#0b2a4a;--celeste:#eaf3fc;--radio:10px}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,Helvetica,sans-serif;color:var(--azul-osc);line-height:1.5;font-size:1rem}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+.contenedor{width:100%;max-width:1200px;margin:0 auto;padding:0 1rem}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+section{padding:2rem 0}
+h2{font-size:1.5rem;margin-bottom:1rem}
+
+/* ===== 2. COMPONENTES REUTILIZABLES ===== */
+.btn{display:inline-block;background:var(--azul);color:#fff;border:0;border-radius:var(--radio);padding:.8rem 1.5rem;font-size:1rem;cursor:pointer}
+.btn:hover,.btn:focus{background:#084fa3}
+.btn--bloque{width:100%}
+
+/* ===== 3. HEADER (mobile-first: menú oculto) ===== */
+.header{background:#fff;box-shadow:0 2px 6px rgba(0,0,0,.08);position:sticky;top:0;z-index:10}
+.header__top{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem;padding-top:.6rem;padding-bottom:.6rem}
+.header__top .logo{margin-right:auto}
+.logo img{height:40px;width:auto}
+.buscador{order:5;flex:1 1 100%;display:flex;background:var(--celeste);border-radius:var(--radio)}
+.buscador input{flex:1;border:0;background:transparent;padding:.6rem}
+.buscador button{border:0;background:transparent;padding:0 .8rem;cursor:pointer}
+.header__cuenta span{display:none}
+.carrito{position:relative;font-size:1.4rem}
+.carrito__n{position:absolute;top:-8px;right:-10px;background:#c62828;color:#fff;font-size:.75rem;font-weight:bold;border-radius:50%;padding:0 .4rem}
+.menu-btn{background:none;border:0;font-size:1.6rem;cursor:pointer}
+.nav{display:none;border-top:1px solid var(--celeste)}
+.nav.abierto{display:block}
+.nav ul{display:flex;flex-direction:column}
+.nav a{display:block;padding:.8rem 0}
+.nav a:hover{color:var(--azul)}
+
+/* ===== 4. HERO ===== */
+.hero{background:linear-gradient(135deg,#bfe0fa,#eaf3fc);padding:2rem 0;text-align:center}
+.hero h1{font-size:2rem;line-height:1.2;margin-bottom:.5rem}
+.hero p{margin-bottom:1rem}
+.hero__imgs{display:flex;justify-content:center;gap:1rem;margin-top:1.5rem}
+.hero__imgs img{width:35%;max-width:150px}
+
+/* ===== 5. BENEFICIOS / PRODUCTOS (Grid) ===== */
+.beneficios{display:grid;grid-template-columns:1fr;gap:1rem;text-align:center}
+.beneficios span{font-size:2rem}
+.beneficios h2{font-size:1.1rem;margin:0}
+.grid-productos{display:grid;grid-template-columns:1fr;gap:1rem}
+.card{border:1px solid #dbe6f1;border-radius:var(--radio);padding:1rem;text-align:center}
+.card img{height:160px;margin:0 auto .5rem}
+.card h3{font-size:1rem;min-height:3em}
+.precio{font-size:1.4rem;font-weight:bold;margin:.5rem 0}
+
+/* ===== 6. EMPRESAS, NOSOTROS, FAQ ===== */
+.empresas{background:var(--celeste)}
+.empresas ul{margin:1rem 0 1rem 1.2rem;list-style:disc}
+.tabla-wrap{overflow-x:auto}
+table{border-collapse:collapse;width:100%;background:#fff}
+caption{text-align:left;font-weight:bold;padding:.5rem 0}
+th,td{border:1px solid #dbe6f1;padding:.6rem;text-align:left}
+th{background:var(--azul);color:#fff}
+details{border:1px solid #dbe6f1;border-radius:var(--radio);padding:.8rem;margin-bottom:.6rem}
+summary{cursor:pointer;font-weight:bold}
+
+/* ===== 7. FORMULARIO ===== */
+.campo{display:flex;flex-direction:column;margin-bottom:1rem}
+.campo label{margin-bottom:.3rem;font-weight:bold}
+.campo input,.campo select,.campo textarea{padding:.7rem;border:1px solid #6b87a3;border-radius:var(--radio);font:inherit}
+
+/* ===== 8. FOOTER ===== */
+.footer{background:var(--azul-osc);color:#fff;padding:1.5rem 0;font-size:.9rem}
+.footer__grid{display:flex;flex-direction:column;gap:1rem}
+.footer nav a{margin-right:1rem}
+
+/* ===== 9. MEDIA QUERY TABLET (769px – 1024px) ===== */
+@media (min-width:769px){
+  .contenedor{padding:0 2rem}
+  .buscador{order:0;flex:1 1 auto}
+  .header__cuenta span{display:inline}
+  .menu-btn{display:none}
+  .nav{display:block}
+  .nav ul{flex-direction:row;justify-content:space-between}
+  .hero{display:flex;align-items:center;justify-content:space-around;text-align:left;padding:3rem 2rem}
+  .hero h1{font-size:2.6rem}
+  .hero__imgs{margin:0}
+  .beneficios{grid-template-columns:repeat(3,1fr)}
+  .grid-productos{grid-template-columns:repeat(2,1fr)}
+  .footer__grid{flex-direction:row;justify-content:space-between;align-items:center}
+}
+
+/* ===== 10. MEDIA QUERY ESCRITORIO (≥ 1025px) ===== */
+@media (min-width:1025px){
+  .hero h1{font-size:3.5rem}
+  .hero__imgs img{max-width:220px}
+  .grid-productos{grid-template-columns:repeat(3,1fr)}
+  section{padding:3rem 0}
+  h2{font-size:1.9rem}
+}
+
+/* ===== 11. FORMULARIOS VALIDADOS (RA3) ===== */
+[hidden]{display:none!important}
+:focus-visible{outline:3px solid #0b2a4a;outline-offset:2px}
+.footer :focus-visible,.toast :focus-visible{outline-color:#fff}
+.formulario form{max-width:760px}
+.formulario--alt{background:var(--celeste)}
+.req{color:#b3261e}
+.ayuda{font-size:.85rem;color:#44607f;margin-top:.25rem}
+.ayuda--intro{margin:-.5rem 0 1rem}
+.error{font-size:.88rem;color:#b3261e;font-weight:bold;min-height:0;margin-top:.25rem}
+.error:empty{display:none}
+.campo input,.campo select,.campo textarea{width:100%;background:#fff;color:var(--azul-osc)}
+.campo input:focus,.campo select:focus,.campo textarea:focus{border-color:var(--azul)}
+.campo--error input,.campo--error select,.campo--error textarea{border:2px solid #b3261e;background:#fff6f5}
+.campo--ok input,.campo--ok select,.campo--ok textarea{border:2px solid #1b7f3b}
+.campo__clave{display:flex;gap:.5rem;align-items:stretch}
+.btn-link{background:none;border:1px solid #6b87a3;border-radius:var(--radio);padding:0 .9rem;color:var(--azul);font:inherit;cursor:pointer;background:#fff}
+.btn-link:hover{background:var(--celeste)}
+.campo--check .check{display:flex;gap:.6rem;align-items:flex-start;font-weight:normal;cursor:pointer}
+.campo--check input{width:1.2rem;height:1.2rem;margin-top:.15rem;flex:none}
+.contador--limite{color:#b3261e;font-weight:bold}
+.form-grid{display:grid;grid-template-columns:1fr;column-gap:1rem}
+.alerta{margin-top:1rem;padding:.8rem 1rem;border-radius:var(--radio);border-left:5px solid;font-weight:bold}
+.alerta:empty{display:none}
+.alerta--exito{background:#e8f6ec;color:#14532d;border-color:#1b7f3b}
+.alerta--error{background:#fdecea;color:#7a1712;border-color:#b3261e}
+@media (min-width:769px){
+  .form-grid{grid-template-columns:repeat(2,1fr)}
+}
+.formulario input,.formulario select,.formulario textarea{scroll-margin-top:9rem} /* el header sticky no tapa el campo enfocado */
+
+/* ===== 12. CUENTA, SESIÓN, CARRITO Y AVISOS (RA3) ===== */
+.header__salir{background:none;border:1px solid var(--azul);color:var(--azul);border-radius:var(--radio);padding:.25rem .7rem;font:inherit;font-size:.85rem;cursor:pointer}
+.header__salir:hover{background:var(--celeste)}
+.header__cuenta{font-weight:bold}
+.btn--sec{background:#fff;color:var(--azul);border:1px solid var(--azul)}
+.btn--sec:hover,.btn--sec:focus{background:var(--celeste)}
+.btn:disabled{opacity:.6;cursor:not-allowed}
+.acciones{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:.5rem}
+.pestanas{display:flex;gap:.4rem;border-bottom:2px solid #dbe6f1;margin-bottom:1.2rem}
+.pestana{background:none;border:0;border-bottom:3px solid transparent;padding:.7rem 1rem;font:inherit;font-weight:bold;color:#44607f;cursor:pointer;margin-bottom:-2px}
+.pestana[aria-selected="true"]{color:var(--azul);border-bottom-color:var(--azul)}
+.panel-sesion{background:var(--celeste);border-radius:var(--radio);padding:1.2rem;max-width:760px}
+.alerta__cerrar{background:none;border:0;font-size:1.4rem;line-height:1;cursor:pointer;color:inherit}
+.toast{position:fixed;left:50%;bottom:1.2rem;transform:translate(-50%,150%);background:var(--azul-osc);color:#fff;padding:.7rem 1.2rem;border-radius:var(--radio);box-shadow:0 4px 14px rgba(0,0,0,.25);transition:transform .25s;z-index:30;max-width:90vw;text-align:center}
+.toast--visible{transform:translate(-50%,0)}
+@media (prefers-reduced-motion:reduce){.toast{transition:none}}
+
+/* RA4: fotografía referencial de catálogo; conserva proporciones en móvil y escritorio. */
+.hero__imgs img { width: 43%; max-width: 165px; height: auto; object-fit: contain; mix-blend-mode: multiply; }
+.hero__imgs { align-items: center; }
+.card img { display:block; width:100%; height:240px; object-fit:contain; margin:0 auto .75rem; }
+.nota-imagenes { text-align:center; font-size:.85rem; color:#46566a; margin:0 0 1rem; }
+@media (min-width: 900px) {
+  .hero__imgs { min-width: 38%; }
+  .hero__imgs img { max-width: 215px; }
+  .card img { height:265px; }
+}
